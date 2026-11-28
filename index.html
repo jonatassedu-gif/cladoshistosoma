@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schistosoma mansoni: classificação e filogenia</title>
+<style>
+:root{--bg:#f3f6f1;--panel:#fff;--ink:#16241c;--mute:#55665c;--line:#cfd9d1;--acc:#8a5a14;--acc2:#b4491f;--soft:#e8f0ea;--ok:#1f7a5a;--bad:#b4351f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a15;--panel:#16251e;--ink:#e6f0e9;--mute:#9bb0a3;--line:#2a3d33;--acc:#e6b35a;--acc2:#ff9f6b;--soft:#1b2d24;--ok:#4fd1a1;--bad:#ff8a73}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+h1,h2,h3,.rk,button,.kick,.chip,dt{font-family:"Trebuchet MS",Verdana,sans-serif}
+header{border-bottom:1px solid var(--line);padding:26px 0 20px}
+.kick{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.05;margin:6px 0 4px;letter-spacing:-.5px}
+.sci{font-size:clamp(20px,3.5vw,28px);margin:0 0 12px;color:var(--acc)}.sci span{font-size:.65em;color:var(--mute);font-style:normal}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+section{margin:28px 0}h2{font-size:24px;margin:0 0 10px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+figure{margin:0 auto;max-width:640px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+figure svg{display:block;width:100%;height:auto}figcaption{font-size:13px;color:var(--mute);padding:8px 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+dl{margin:0}dt{font-weight:700;font-size:13px;color:var(--acc);text-transform:uppercase;letter-spacing:.05em;margin-top:10px}dt:first-child{margin-top:0}dd{margin:2px 0 0;font-size:16px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 16px}
+button{font-size:14px;cursor:pointer;color:var(--ink)}
+.ctl button{padding:9px 14px;border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:44px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+ol{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--line)}
+ol li{position:relative;margin:0 0 10px 12px}
+ol li::before{content:"";position:absolute;left:-23px;top:20px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+ol li.sp::before{background:var(--acc2);border-color:var(--acc2)}
+ol li button{width:100%;text-align:left;display:flex;gap:12px;align-items:baseline;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;min-height:48px}
+ol li.sp button{border:2px solid var(--acc2);background:var(--soft)}
+.rk{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);min-width:84px;font-weight:700}
+.nm{font-size:18px;font-weight:700}
+.dt{margin:6px 0 0;padding:10px 14px;background:var(--soft);border-radius:8px;font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:760px){.two{grid-template-columns:1fr}}
+.card h3{margin:0 0 6px;font-size:17px}.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+.mn{font-size:20px;text-align:center;border:2px dashed var(--acc);border-radius:12px;padding:14px;margin:10px 0}
+.q{margin:0 0 18px}.q p{margin:0 0 8px}
+.q button{display:block;width:100%;text-align:left;padding:10px 14px;margin:6px 0;border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:44px;font-size:16px}
+.q button.ok{border-color:var(--ok);background:var(--soft);font-weight:700}.q button.bad{border-color:var(--bad)}
+.fb{font-size:15px;color:var(--mute)}#res{font-weight:700;font-family:"Trebuchet MS",sans-serif}
+.more{display:flex;flex-wrap:wrap;gap:10px}.more a{padding:11px 16px;border:1px solid var(--acc);color:var(--acc);border-radius:8px;text-decoration:none;font:600 15px "Trebuchet MS",sans-serif;background:var(--panel)}
+footer{border-top:1px solid var(--line);padding:16px 0 28px;color:var(--mute);font-size:14px}
+</style></head><body>
+<header><div class="wrap"><p class="kick">Filo Platyhelminthes · Parasita</p><h1>Esquistossomo</h1>
+<p class="sci"><i>Schistosoma mansoni</i> <span>Sambon, 1907</span></p><div class="chips"><span class="chip">Animal</span><span class="chip">Platelminto</span><span class="chip">Trematódeo</span><span class="chip">Parasita</span></div></div></header>
+<main class="wrap">
+<section><figure><svg viewBox="0 0 400 270" role="img" aria-label="Ilustração esquemática de um casal de Schistosoma mansoni: macho com a fêmea no canal ginecóforo"><rect width="400" height="270" fill="#eaf1e6"/>
+<path d="M90 172 Q205 130 330 172 Q372 186 386 152" fill="none" stroke="#5e3f38" stroke-width="10" stroke-linecap="round"/>
+<path d="M90 172 Q205 130 330 172 Q372 186 386 152" fill="none" stroke="#b98d83" stroke-width="6" stroke-linecap="round"/>
+<path d="M70 150 Q200 112 330 150" fill="none" stroke="#8d8760" stroke-width="36" stroke-linecap="round"/>
+<path d="M70 150 Q200 112 330 150" fill="none" stroke="#e1dbb8" stroke-width="32" stroke-linecap="round"/>
+<path d="M92 146 Q200 108 318 146" fill="none" stroke="#3a2a22" stroke-width="2.5" opacity=".6"/>
+<g fill="#f2d7a1" stroke="#b9a66e"><circle cx="222" cy="128" r="6"/><circle cx="238" cy="127" r="6"/><circle cx="254" cy="128" r="6"/><circle cx="270" cy="130" r="6"/></g>
+<circle cx="74" cy="148" r="12" fill="#c98b4f" stroke="#7a3b2a" stroke-width="2"/><circle cx="74" cy="148" r="4.5" fill="#5a2a1c"/>
+<circle cx="126" cy="152" r="10" fill="#c98b4f" stroke="#7a3b2a" stroke-width="2"/><circle cx="126" cy="152" r="3.5" fill="#5a2a1c"/>
+<g font-family="Trebuchet MS,Verdana,sans-serif" font-size="13" fill="#2b3a31"><text x="180" y="88">macho</text><path d="M200 94 L205 112" stroke="#2b3a31"/><text x="226" y="212">fêmea (no canal ginecóforo)</text><path d="M250 198 L240 166" stroke="#2b3a31"/><text x="40" y="112">ventosas</text><path d="M62 118 L72 136 M82 118 L122 142" stroke="#2b3a31" fill="none"/></g>
+<ellipse cx="320" cy="238" rx="16" ry="10" fill="#e6c03a" stroke="#a88a1c" stroke-width="2"/><path d="M314 244 L305 258" stroke="#a88a1c" stroke-width="3" stroke-linecap="round"/>
+<text x="344" y="242" font-family="Trebuchet MS,Verdana,sans-serif" font-size="13" fill="#2b3a31">ovo</text></svg><figcaption>Ilustração esquemática, sem escala. O macho carrega a fêmea no canal ginecóforo.</figcaption></figure></section>
+
+<section><h2>Hierarquia filogenética</h2>
+<p>Do grupo mais amplo ao mais específico. Toque em cada nível para ler o que o define; o último nível (laranja) é a espécie.</p>
+<div class="ctl"><button id="st">Modo passo a passo</button><button id="nx" hidden>Próximo nível ▸</button><button id="al">Mostrar todos</button></div>
+<ol id="lad"></ol></section>
+
+<section class="card"><h2>Ficha rápida</h2><dl id="fx"></dl></section>
+</main>
+<script>
+const D={"fx": [["Papel na saúde", "Agente da esquistossomose mansônica (“xistose”, “barriga-d’água”)."], ["Hospedeiros", "Definitivo: o ser humano. Intermediário: caramujos do gênero <i>Biomphalaria</i>."], ["Onde vive o adulto", "Nas veias do sistema porta e mesentéricas, onde macho e fêmea vivem acasalados. Medem cerca de 1 a 1,5 cm."], ["Como se pega", "As cercárias, larvas liberadas pelo caramujo, penetram a pele em contato com água de lagoas e córregos contaminados."], ["Curiosidade", "Ao contrário da maioria dos platelmintos, tem sexos separados. <i>Schistosoma</i> significa “corpo fendido”, em alusão ao canal do macho."], ["Prevenção", "Saneamento básico, tratamento dos doentes, educação em saúde e evitar contato com água de focos."]], "ranks": [["Domínio", "Eukarya", "Organismos formados por células com núcleo delimitado por membrana (eucariontes)."], ["Reino", "Animalia", "Seres multicelulares, heterótrofos, sem parede celular e com tecidos organizados."], ["Filo", "Platyhelminthes", "Vermes de corpo achatado dorsoventralmente, sem celoma, de simetria bilateral e sistema digestório incompleto."], ["Classe", "Trematoda", "Parasitas com ventosas e revestimento corporal chamado tegumento; os ciclos envolvem moluscos."], ["Subclasse", "Digenea", "Ciclo com hospedeiro intermediário (molusco) e definitivo (vertebrado), com várias fases larvais."], ["Ordem", "Diplostomida", "Inclui os esquistossomos. Livros mais antigos usam o nome Strigeidida."], ["Família", "Schistosomatidae", "Vivem em vasos sanguíneos e têm sexos separados, algo raro entre os trematódeos."], ["Gênero", "<i>Schistosoma</i>", "Inclui as espécies causadoras da esquistossomose humana."], ["Espécie", "<i>Schistosoma mansoni</i>", "Ovos com espinho lateral, hospedeiros do gênero <i>Biomphalaria</i> e ocorrência nas Américas e na África."]], "ds": ["Por que o ciclo não se completa sem o caramujo?", "Como o saneamento básico interrompe o ciclo do parasita?", "Quais as vantagens e desvantagens de um parasita ter sexos separados?"], "at": ["Jogo do ciclo: montar cartas na ordem ovo → miracídio → esporocisto → cercária → esquistossômulo → verme adulto.", "Comparação: listar diferenças entre o esquistossomo e uma planária de vida livre, que também é platelminto."], "quiz": [["Qual característica é típica dos platelmintos?", ["Exoesqueleto de quitina", "Corpo achatado dorsoventralmente e sem celoma", "Concha calcária", "Corpo cilíndrico com pseudoceloma"], 1, "Platelmintos são achatados e acelomados."], ["Quem é o hospedeiro intermediário do <i>S. mansoni</i>?", ["<i>Aedes aegypti</i>", "Caramujo do gênero <i>Biomphalaria</i>", "Um peixe", "O porco"], 1, "As fases larvais se desenvolvem em caramujos <i>Biomphalaria</i>."], ["O que diferencia a família Schistosomatidae da maioria dos trematódeos?", ["Tem sexos separados", "Não tem ventosas", "Vive no ar", "Não produz ovos"], 0, "A maioria é hermafrodita; os esquistossomos têm machos e fêmeas."]]};
+const $=id=>document.getElementById(id);
+$('fx').innerHTML=D.fx.map(f=>`<dt>${f[0]}</dt><dd>${f[1]}</dd>`).join('');
+let shown=D.ranks.length;
+function render(openLast){const lad=$('lad');lad.innerHTML='';
+ D.ranks.forEach((r,i)=>{if(i>=shown)return;const li=document.createElement('li');
+  if(i===D.ranks.length-1)li.className='sp';
+  li.innerHTML=`<button aria-expanded="false"><span class="rk">${r[0]}</span><span class="nm">${r[1]}</span></button><div class="dt" hidden>${r[2]}</div>`;
+  const b=li.querySelector('button'),d=li.querySelector('.dt');
+  const tg=()=>{const o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o)};
+  b.onclick=tg;if(openLast&&i===shown-1)tg();lad.appendChild(li)});
+ $('nx').hidden=shown>=D.ranks.length;}
+$('st').onclick=()=>{shown=1;render(true)};
+$('nx').onclick=()=>{shown++;render(true)};
+$('al').onclick=()=>{shown=D.ranks.length;render(false)};
+render(false);
+</script></body></html>
